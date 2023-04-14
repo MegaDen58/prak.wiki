@@ -1,0 +1,1 @@
+![Диаграмма развёртывания](https://imgur.com/a/LAaCHIr)
